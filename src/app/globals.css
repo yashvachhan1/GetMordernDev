@@ -711,6 +711,7 @@ section[style*="padding:30px var(--px) 90px"]{padding-bottom:60px !important}
 @media (max-width:640px){
 .hdr .hdr-cta{display:none}
 .callbar{display:flex;align-items:center;gap:10px;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:90;min-height:54px;padding:0 20px;border-radius:999px;background:#01423b;color:#fff;text-decoration:none;font:600 15.5px 'Inter',sans-serif;box-shadow:0 18px 40px rgba(1,66,59,.35)}
+.callbar:hover,.callbar:focus-visible{color:#fff}
 .callbar small{margin-left:auto;font-size:12.5px;font-weight:500;color:#bfe6da}
 body{padding-bottom:84px}
 }

@@ -3,6 +3,7 @@ import "./globals.css";
 import { SITE } from "@/lib/site";
 import { JsonLd, organizationLd, websiteLd } from "@/lib/seo";
 import MobileCallBar from "@/components/site/MobileCallBar";
+import SmoothScroll from "@/components/site/SmoothScroll";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <JsonLd data={[organizationLd, websiteLd]} />
         {children}
         <MobileCallBar />
+        <SmoothScroll />
       </body>
     </html>
   );

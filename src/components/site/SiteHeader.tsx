@@ -120,7 +120,8 @@ export default function SiteHeader() {
             <span />
             <span />
           </summary>
-          <nav className="mpanel" aria-label="Main">
+          {/* data-lenis-prevent: the menu scrolls on its own when it is taller than the screen */}
+          <nav className="mpanel" aria-label="Main" data-lenis-prevent="">
             <MobileGroup label="AI Solutions" items={AI_ITEMS} />
             <MobileGroup label="Services" items={SERVICE_ITEMS} />
             <Link href="/how-it-works/">How it works</Link>
