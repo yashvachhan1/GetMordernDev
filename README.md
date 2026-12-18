@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GetModernDev website (Next.js)
 
-## Getting Started
+The GetModernDev marketing site: 17 pages and 10 Insights articles, built with the Next.js App Router.
+Every page is statically generated, so it can be served from any host.
 
-First, run the development server:
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
+npm start        # serve the production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+If Windows blocks Next.js's native compiler ("An Application Control policy has blocked this file"),
+use the WebAssembly versions of the same commands: `npm run dev:wasm`, `npm run build:wasm`, `npm run start:wasm`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Before going live
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Set `NEXT_PUBLIC_SITE_URL` to the real domain, for example `https://getmoderndev.com`.
+  It is used for canonical URLs, the sitemap, robots.txt, Open Graph and structured data.
+  The default is set in `src/lib/site.ts`.
+- Fill in `CONTACT` in `src/lib/site.ts`: company phone, AI demo line, email and the Delaware street address.
+  The footer, the "Call our AI" buttons, `/llms.txt` and the Organization schema read them from there.
+  Until the demo line is set, "Call our AI" opens `/ai-demos/`.
+- Replace the design's placeholders that still appear on the pages: `[Demo Phone Number]`, `[Email]`,
+  `[starting price]`, `[Author name, role]`, `[every six months]`, the Sources links in each article (`#` now) and the demo links.
+- Keep Success Stories out of the menu until two real, client-approved stories are on the page
+  (content plan rule). It is in the header's Work menu and the footer now.
+- The contact form, newsletter boxes and Insights email box only show a success message.
+  Connect them to an email or CRM service before launch.
 
-## Learn More
+## Where things are
 
-To learn more about Next.js, take a look at the following resources:
+| Path | What it is |
+| --- | --- |
+| `src/app/**/page.tsx` | Routes. Each sets its metadata and structured data, then renders the page content. |
+| `src/app/insights/[slug]/page.tsx` | All Insights articles (statically generated from `src/lib/posts.ts`). To add one: put its entry in `posts.ts`, its markup in `src/content/insights/<slug>.tsx`, its CSS in `src/styles/pages/<slug>.css`, and add it to `CONTENT` here. The Insights cards, sitemap and `/llms.txt` pick it up from `posts.ts`. |
+| `src/lib/pages.ts`, `src/lib/posts.ts` | URLs, title tags, meta descriptions, breadcrumbs and schema types for every page and article. Each article's card text, reading time and "Last updated" date (`updated`) are in `posts.ts`. |
+| `src/lib/seo.tsx` | Metadata helpers and JSON-LD (Organization, ProfessionalService, Service, FAQPage, BreadcrumbList, CollectionPage, Blog, BlogPosting, HowTo, ContactPage, AboutPage). |
+| `src/lib/faq-extract.ts` | Builds FAQPage data from each page's "Quick answers" markup (and HowTo steps from a step-by-step article's numbered lists), so the schema always matches the page. |
+| `src/app/sitemap.ts`, `src/app/robots.ts`, `src/app/llms.txt/` | `/sitemap.xml`, `/robots.txt` (search and AI crawlers allowed by name) and `/llms.txt`. |
+| `next.config.ts` | `trailingSlash: true` (URLs end in `/`, as in the content plan) and permanent redirects from the first build's addresses. |
+| `src/content/` | Page markup, converted from the design. |
+| `src/components/site/` | Shared header and footer, and `PageStyles` (inlines a page's own CSS). |
+| `src/styles/pages/` | Each page's own CSS. `src/app/globals.css` holds the fonts and the styles all pages share. |
+| `src/effects/` | Each page's interactions (scroll reveals, sliders, FAQ accordion, demo animations). |
+| `public/assets`, `public/fonts` | Images and self-hosted Inter and Outfit fonts. |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Regenerating from a new design export
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`src/content`, `src/effects`, `src/styles/pages`, `src/components/site/SiteHeader.tsx` and `SiteFooter.tsx`
+are generated from the Claude Design export by `../_build/convert.mjs`.
+Hand edits there are lost if you regenerate, so after the first launch treat them as normal source files
+and edit them directly.
 
-## Deploy on Vercel
+Already hand-edited since the conversion: `SiteHeader.tsx` and `SiteFooter.tsx` (menu and footer from the content plan),
+every internal link in `src/content` (moved to the content plan's URLs, with trailing slashes), and the breadcrumbs
+on the three AI pages. Regenerating would undo these, and `gen-routes.mjs` would recreate the old route folders.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+# from the GetMordernDev folder, after unzipping new exports into _extracted/
+python -I _build/build.py _extracted site
+cd getmoderndev-next && node ../_build/convert.mjs ../site . && node ../_build/gen-routes.mjs
+```

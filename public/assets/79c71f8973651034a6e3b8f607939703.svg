@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 760" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22bd9a"></stop><stop offset="1" stop-color="#047465"></stop></linearGradient>
+</defs>
+<rect x="10" y="10" width="360" height="740" rx="58" fill="#19232c"></rect>
+<rect x="24" y="24" width="332" height="712" rx="46" fill="#fff"></rect>
+<rect x="140" y="38" width="100" height="26" rx="13" fill="#19232c"></rect>
+<text x="190" y="104" font-size="13" fill="#4a5862" text-anchor="middle">Incoming call · 9:02 pm</text>
+<circle cx="190" cy="170" r="62" fill="#dff2ec"></circle><circle cx="190" cy="170" r="46" fill="url(#g1)"></circle>
+<path d="M171 152c-4 5 0 23 14 37s32 17 37 13l4-9-14-10-9 5c-6-3-12-9-15-15l5-9-9-14z" fill="#fff"></path>
+<text x="190" y="256" font-size="21" font-weight="700" fill="#19232c" text-anchor="middle">Tailor shop (demo)</text>
+<text x="190" y="280" font-size="13.5" font-weight="700" fill="#057c67" text-anchor="middle">AI receptionist is answering</text>
+<g fill="#22bd9a">
+<rect x="96" y="304" width="7" height="18" rx="3.5"></rect><rect x="112" y="298" width="7" height="30" rx="3.5"></rect><rect x="128" y="292" width="7" height="42" rx="3.5"></rect><rect x="144" y="300" width="7" height="26" rx="3.5"></rect><rect x="160" y="290" width="7" height="46" rx="3.5"></rect><rect x="176" y="297" width="7" height="32" rx="3.5"></rect><rect x="192" y="288" width="7" height="50" rx="3.5"></rect><rect x="208" y="296" width="7" height="34" rx="3.5"></rect><rect x="224" y="292" width="7" height="42" rx="3.5"></rect><rect x="240" y="301" width="7" height="24" rx="3.5"></rect><rect x="256" y="305" width="7" height="16" rx="3.5"></rect><rect x="272" y="309" width="7" height="8" rx="3.5"></rect>
+</g>
+<rect x="44" y="360" width="262" height="76" rx="22" fill="#eef6f3"></rect>
+<text x="62" y="391" font-size="14.5" fill="#19232c">I need a suit jacket taken in</text>
+<text x="62" y="413" font-size="14.5" fill="#19232c">before the 21st.</text>
+<rect x="74" y="452" width="262" height="76" rx="22" fill="#057c67"></rect>
+<text x="92" y="483" font-size="14.5" fill="#fff">Happy to help. What day works</text>
+<text x="92" y="505" font-size="14.5" fill="#fff">for a fitting this week?</text>
+<rect x="44" y="548" width="216" height="36" rx="18" fill="#dff2ec"></rect>
+<circle cx="66" cy="566" r="9" fill="#057c67"></circle><path d="M61.5 566l3.2 3.2 5.5-6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<text x="82" y="571" font-size="13" font-weight="700" fill="#01423b">Confirmation texted</text>
+<circle cx="110" cy="654" r="30" fill="#eef6f3"></circle><rect x="100" y="640" width="20" height="28" rx="10" fill="none" stroke="#19232c" stroke-width="3"></rect>
+<circle cx="190" cy="654" r="30" fill="#eef6f3"></circle><g fill="#19232c"><circle cx="181" cy="645" r="3.2"></circle><circle cx="190" cy="645" r="3.2"></circle><circle cx="199" cy="645" r="3.2"></circle><circle cx="181" cy="654" r="3.2"></circle><circle cx="190" cy="654" r="3.2"></circle><circle cx="199" cy="654" r="3.2"></circle><circle cx="181" cy="663" r="3.2"></circle><circle cx="190" cy="663" r="3.2"></circle><circle cx="199" cy="663" r="3.2"></circle></g>
+<circle cx="270" cy="654" r="30" fill="#19232c"></circle><path d="M258 656c8-8 16-8 24 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"></path>
+</svg>

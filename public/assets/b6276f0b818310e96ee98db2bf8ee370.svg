@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22bd9a"></stop><stop offset="1" stop-color="#047465"></stop></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#bcd9d1"></circle></pattern>
+<marker id="ar" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto"><path d="M1 1l7 4-7 4z" fill="#057c67"></path></marker>
+</defs>
+<rect x="10" y="10" width="700" height="500" rx="28" fill="#eef6f3"></rect>
+<rect x="10" y="10" width="700" height="500" rx="28" fill="url(#dots)"></rect>
+<rect x="44" y="50" width="176" height="290" rx="18" fill="#fff" stroke="#bcd9d1" stroke-width="2" stroke-dasharray="7 6"></rect>
+<rect x="62" y="70" width="60" height="12" rx="6" fill="#c9d8d4"></rect><rect x="62" y="104" width="140" height="64" rx="10" fill="none" stroke="#bcd9d1" stroke-width="2"></rect><path d="M62 104l140 64M202 104L62 168" stroke="#bcd9d1" stroke-width="2"></path>
+<rect x="62" y="188" width="140" height="10" rx="5" fill="#c9d8d4"></rect><rect x="62" y="208" width="110" height="10" rx="5" fill="#c9d8d4"></rect><rect x="62" y="236" width="64" height="26" rx="13" fill="none" stroke="#9fb9b2" stroke-width="2"></rect><rect x="62" y="284" width="140" height="36" rx="8" fill="none" stroke="#bcd9d1" stroke-width="2"></rect>
+<rect x="272" y="50" width="176" height="290" rx="18" fill="#fff" stroke="#9fcfc2" stroke-width="2"></rect>
+<rect x="290" y="70" width="60" height="12" rx="6" fill="#9fcfc2"></rect><rect x="290" y="104" width="140" height="64" rx="10" fill="#dff2ec"></rect>
+<rect x="290" y="188" width="140" height="10" rx="5" fill="#9fcfc2"></rect><rect x="290" y="208" width="110" height="10" rx="5" fill="#9fcfc2"></rect><rect x="290" y="236" width="64" height="26" rx="13" fill="#057c67"></rect><rect x="290" y="284" width="140" height="36" rx="8" fill="#dff2ec"></rect>
+<rect x="500" y="50" width="176" height="290" rx="18" fill="#fff" stroke="#057c67" stroke-width="2.5"></rect>
+<rect x="518" y="70" width="60" height="12" rx="6" fill="#19232c"></rect><rect x="518" y="104" width="140" height="64" rx="12" fill="url(#g1)"></rect><circle cx="624" cy="124" r="20" fill="#fff" opacity=".2"></circle>
+<rect x="518" y="188" width="140" height="10" rx="5" fill="#19232c"></rect><rect x="518" y="208" width="110" height="10" rx="5" fill="#c9d8d4"></rect><rect x="518" y="236" width="64" height="26" rx="13" fill="#057c67"></rect><rect x="518" y="284" width="140" height="36" rx="10" fill="#eef6f3"></rect>
+<path d="M226 195H266" stroke="#057c67" stroke-width="3" fill="none" marker-end="url(#ar)"></path><path d="M454 195H494" stroke="#057c67" stroke-width="3" fill="none" marker-end="url(#ar)"></path>
+<g font-size="13" font-weight="700" text-anchor="middle"><rect x="62" y="356" width="140" height="30" rx="15" fill="#fff"></rect><text x="132" y="376" fill="#4a5862">Wireframe</text><rect x="290" y="356" width="140" height="30" rx="15" fill="#fff"></rect><text x="360" y="376" fill="#057c67">Prototype</text><rect x="518" y="356" width="140" height="30" rx="15" fill="#057c67"></rect><text x="588" y="376" fill="#fff">UI design</text></g>
+<g><circle cx="76" cy="446" r="22" fill="#22bd9a"></circle><circle cx="128" cy="446" r="22" fill="#057c67"></circle><circle cx="180" cy="446" r="22" fill="#01423b"></circle><circle cx="232" cy="446" r="22" fill="#19232c"></circle><circle cx="284" cy="446" r="22" fill="#dff2ec" stroke="#bcd9d1" stroke-width="2"></circle></g>
+<rect x="520" y="414" width="140" height="64" rx="16" fill="#fff"></rect><text x="552" y="458" font-size="34" font-weight="700" fill="#19232c">Aa</text><rect x="606" y="432" width="38" height="8" rx="4" fill="#c9d8d4"></rect><rect x="606" y="448" width="28" height="8" rx="4" fill="#c9d8d4"></rect>
+<path d="M388 232l0 54 14-13 9 20 9-4-9-20 19-1z" fill="#19232c" stroke="#fff" stroke-width="2" stroke-linejoin="round"></path>
+<rect x="404" y="286" width="62" height="24" rx="12" fill="#19232c"></rect><text x="435" y="303" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">You</text>
+</svg>

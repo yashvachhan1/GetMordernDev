@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" font-family="Arial, Helvetica, sans-serif">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22bd9a"></stop><stop offset="1" stop-color="#047465"></stop></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1aad8c"></stop><stop offset="1" stop-color="#01423b"></stop></linearGradient>
+</defs>
+<rect x="10" y="10" width="880" height="560" rx="26" fill="#fff" stroke="#d5e3df" stroke-width="2"></rect>
+<path d="M10 36a26 26 0 0 1 26-26h828a26 26 0 0 1 26 26v38H10z" fill="#eef6f3"></path>
+<circle cx="46" cy="42" r="8" fill="#cfe0db"></circle><circle cx="72" cy="42" r="8" fill="#cfe0db"></circle><circle cx="98" cy="42" r="8" fill="#cfe0db"></circle>
+<rect x="150" y="26" width="420" height="32" rx="16" fill="#fff" stroke="#d5e3df"></rect>
+<text x="176" y="47" font-size="14" fill="#4a5862">yourbusiness.com</text>
+<rect x="48" y="98" width="96" height="22" rx="7" fill="#057c67"></rect>
+<rect x="540" y="104" width="64" height="10" rx="5" fill="#c9d8d4"></rect><rect x="624" y="104" width="64" height="10" rx="5" fill="#c9d8d4"></rect><rect x="708" y="104" width="64" height="10" rx="5" fill="#c9d8d4"></rect>
+<rect x="790" y="94" width="70" height="30" rx="15" fill="#19232c"></rect>
+<rect x="48" y="160" width="390" height="30" rx="9" fill="#19232c"></rect>
+<rect x="48" y="204" width="330" height="30" rx="9" fill="#19232c"></rect>
+<rect x="48" y="248" width="210" height="30" rx="9" fill="#22bd9a"></rect>
+<rect x="48" y="300" width="360" height="11" rx="5.5" fill="#c9d8d4"></rect><rect x="48" y="322" width="300" height="11" rx="5.5" fill="#c9d8d4"></rect>
+<rect x="48" y="360" width="170" height="48" rx="24" fill="#057c67"></rect>
+<text x="133" y="390" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Book a call</text>
+<rect x="234" y="360" width="150" height="48" rx="24" fill="#fff" stroke="#057c67" stroke-width="2"></rect>
+<text x="309" y="390" font-size="16" font-weight="700" fill="#057c67" text-anchor="middle">Order online</text>
+<rect x="470" y="150" width="390" height="282" rx="26" fill="url(#g1)"></rect>
+<circle cx="790" cy="205" r="70" fill="#fff" opacity=".16"></circle><circle cx="530" cy="400" r="96" fill="#fff" opacity=".12"></circle>
+<rect x="500" y="318" width="210" height="78" rx="18" fill="#fff"></rect>
+<circle cx="538" cy="357" r="20" fill="#dff2ec"></circle><path d="M530 358l6 6 12-13" stroke="#057c67" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+<rect x="570" y="342" width="110" height="11" rx="5.5" fill="#19232c"></rect><rect x="570" y="362" width="80" height="9" rx="4.5" fill="#c9d8d4"></rect>
+<rect x="690" y="180" width="150" height="62" rx="16" fill="#fff"></rect>
+<rect x="708" y="196" width="80" height="10" rx="5" fill="#19232c"></rect><rect x="708" y="215" width="110" height="9" rx="4.5" fill="#c9d8d4"></rect>
+<rect x="48" y="452" width="250" height="96" rx="20" fill="#eef6f3"></rect><rect x="326" y="452" width="250" height="96" rx="20" fill="#eef6f3"></rect><rect x="604" y="452" width="250" height="96" rx="20" fill="#eef6f3"></rect>
+<circle cx="86" cy="500" r="22" fill="url(#g1)"></circle><circle cx="364" cy="500" r="22" fill="url(#g2)"></circle><circle cx="642" cy="500" r="22" fill="#19232c"></circle>
+<rect x="122" y="486" width="110" height="11" rx="5.5" fill="#19232c"></rect><rect x="122" y="506" width="80" height="9" rx="4.5" fill="#c9d8d4"></rect>
+<rect x="400" y="486" width="110" height="11" rx="5.5" fill="#19232c"></rect><rect x="400" y="506" width="80" height="9" rx="4.5" fill="#c9d8d4"></rect>
+<rect x="678" y="486" width="110" height="11" rx="5.5" fill="#19232c"></rect><rect x="678" y="506" width="80" height="9" rx="4.5" fill="#c9d8d4"></rect>
+</svg>
