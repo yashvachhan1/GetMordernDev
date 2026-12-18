@@ -42,7 +42,7 @@ use the WebAssembly versions of the same commands: `npm run dev:wasm`, `npm run 
 | `src/app/sitemap.ts`, `src/app/robots.ts`, `src/app/llms.txt/` | `/sitemap.xml`, `/robots.txt` (search and AI crawlers allowed by name) and `/llms.txt`. |
 | `next.config.ts` | `trailingSlash: true` (URLs end in `/`, as in the content plan) and permanent redirects from the first build's addresses. |
 | `src/content/` | Page markup, converted from the design. |
-| `src/components/site/` | Shared header and footer, `PageStyles` (inlines a page's own CSS) and `SmoothScroll` (eased mouse-wheel scrolling with Lenis; touch scrolling stays native, and it is off for visitors who ask for reduced motion). |
+| `src/components/site/` | Shared header and footer, `PageStyles` (inlines a page's own CSS), `SmoothScroll` (eased mouse-wheel scrolling with Lenis; touch scrolling stays native, and it is off for visitors who ask for reduced motion) and `SiteLoader` (the logo loader on a full page load, at least `MIN_MS`; styles in `src/styles/loader.css`, images in `public/assets/loader/`). |
 | `src/styles/pages/` | Each page's own CSS. `src/app/globals.css` holds the fonts and the styles all pages share. |
 | `src/effects/` | Each page's interactions (scroll reveals, sliders, FAQ accordion, demo animations). |
 | `public/assets`, `public/fonts` | Images and self-hosted Inter and Outfit fonts. |

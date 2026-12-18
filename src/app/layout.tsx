@@ -4,6 +4,7 @@ import { SITE } from "@/lib/site";
 import { JsonLd, organizationLd, websiteLd } from "@/lib/seo";
 import MobileCallBar from "@/components/site/MobileCallBar";
 import SmoothScroll from "@/components/site/SmoothScroll";
+import SiteLoader from "@/components/site/SiteLoader";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -22,8 +23,10 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en-US" data-scroll-behavior="smooth">
+    // suppressHydrationWarning: the loader's script adds a class to <html> before React hydrates
+    <html lang="en-US" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body style={{ margin: 0 }}>
+        <SiteLoader />
         <JsonLd data={[organizationLd, websiteLd]} />
         {children}
         <MobileCallBar />

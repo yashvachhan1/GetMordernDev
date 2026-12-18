@@ -1,0 +1,58 @@
+/* Page loader, from the "Logo loader 4" design export (colours, timings and keyframes unchanged).
+   Shown on a full page load; the script in src/components/site/SiteLoader.tsx hides it.
+   Sizes are the design's pixel values times --u: .42px at most (the design's logo at about 40% of its
+   size), and smaller on phones and short windows. The background (from the first "Logo loader"
+   design) uses --ub instead, which keeps its glow at the design's size for a 1920 px artboard, scaled
+   to the screen. */
+html.ld-on{overflow:hidden}
+#gmd-loader{position:fixed;inset:0;z-index:1000;--u:min(.42px,calc(54vw / 640),calc(60vh / 640));--ub:min(1px,calc(100vmax / 1920));transition:opacity .8s cubic-bezier(.4,0,.2,1) .3s,visibility 0s linear 1.1s;animation:ldsafe .5s ease 8s forwards}
+#gmd-loader.ld-done{opacity:0;visibility:hidden;pointer-events:none}
+#gmd-loader.ld-gone{display:none}
+/* Leaving: the logo and name lift and fade first (like the design's own fade-out), then the background fades */
+#gmd-loader .l4-in{transition:opacity .55s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+#gmd-loader.ld-done .l4-in{opacity:0;transform:scale(1.06)}
+/* If the script never runs, the loader still goes away */
+@keyframes ldsafe{to{opacity:0;visibility:hidden}}
+
+/* The angle of the logo's reveal sweep. Browsers without @property show the logo without the sweep. */
+@property --a{syntax:"<angle>";inherits:false;initial-value:0deg}
+.l4{width:100%;height:100%;position:relative;overflow:hidden;background:#f3f9f7;display:flex;align-items:center;justify-content:center;font-family:Inter,sans-serif}
+/* Background from the first "Logo loader" design: a breathing glow behind the logo and a soft tint in two corners */
+.l4:before{content:"";position:absolute;width:calc(900 * var(--ub));height:calc(900 * var(--ub));border-radius:50%;background:radial-gradient(circle,#bfe6da 0,rgba(191,230,218,0) 68%);left:50%;top:44%;transform:translate(-50%,-50%);animation:ldg 4.4s ease-in-out infinite}
+.l4:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 12%,rgba(34,189,154,.12),transparent 38%),radial-gradient(circle at 10% 90%,rgba(5,124,103,.10),transparent 40%)}
+.l4-in{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center}
+.l4-st{position:relative;width:calc(640 * var(--u));height:calc(560 * var(--u));display:flex;align-items:center;justify-content:center}
+.l4-pr{position:absolute;left:50%;top:50%;width:calc(440 * var(--u));height:calc(440 * var(--u));margin:calc(-220 * var(--u)) 0 0 calc(-220 * var(--u));border-radius:50%;border:2px solid #22bd9a;opacity:0;animation:l4pr 4.8s ease-out infinite both}
+.l4-pr.p2{animation-delay:.5s}.l4-pr.p3{animation-delay:1s}
+.l4-fl{position:relative;width:calc(480 * var(--u));height:calc(398 * var(--u));animation:l4fl 4.8s ease-in-out infinite both}
+.l4-fl img{position:absolute;inset:0;width:100%;height:100%;display:block}
+.l4-sw{-webkit-mask-image:conic-gradient(from 0deg at 50% 50%,#000 var(--a),transparent var(--a));mask-image:conic-gradient(from 0deg at 50% 50%,#000 var(--a),transparent var(--a));animation:l4sw 4.8s cubic-bezier(.6,.05,.3,1) infinite both}
+.l4-gh{opacity:.12;filter:grayscale(1)}
+.l4-dot{position:absolute;inset:0;animation:l4rot 4.8s cubic-bezier(.6,.05,.3,1) infinite both}
+.l4-dot:after{content:"";position:absolute;left:50%;top:calc(-34 * var(--u));width:calc(16 * var(--u));height:calc(16 * var(--u));margin-left:calc(-8 * var(--u));border-radius:50%;background:#22bd9a;box-shadow:0 0 0 calc(6 * var(--u)) rgba(34,189,154,.2),0 0 calc(28 * var(--u)) calc(8 * var(--u)) rgba(34,189,154,.55)}
+.l4-s1{animation:l4s1 4.8s cubic-bezier(.3,1.7,.5,1) infinite both}
+.l4-s2{animation:l4s2 4.8s cubic-bezier(.3,1.7,.5,1) infinite both}
+.l4-s3{animation:l4s3 4.8s cubic-bezier(.3,1.7,.5,1) infinite both}
+.l4-nm{margin-top:calc(4 * var(--u));font:600 max(13px,calc(36 * var(--u)))/1 Outfit,sans-serif;color:#19232c;letter-spacing:-.01em;animation:l4nm 4.8s ease infinite both}
+.l4-nm b{color:#057c67;font-weight:600}
+.l4-d{margin-top:calc(20 * var(--u));display:flex;gap:calc(10 * var(--u));animation:l4nm 4.8s ease infinite both}
+.l4-d i{width:max(7px,calc(11 * var(--u)));height:max(7px,calc(11 * var(--u)));border-radius:50%;background:#22bd9a;animation:l4bn 1s ease-in-out infinite}
+.l4-d i:nth-child(2){animation-delay:.15s;background:#057c67}.l4-d i:nth-child(3){animation-delay:.3s;background:#d9893a}
+@keyframes ldg{0%,100%{opacity:.7;transform:translate(-50%,-50%) scale(.92)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.06)}}
+@keyframes l4sw{0%,4%{--a:0deg}58%,100%{--a:360deg}}
+@keyframes l4rot{0%,4%{transform:rotate(0);opacity:1}58%{transform:rotate(360deg);opacity:1}62%,100%{transform:rotate(360deg);opacity:0}}
+@keyframes l4fl{0%{opacity:0;transform:scale(.92)}6%{opacity:1}58%{transform:scale(1)}72%{transform:translateY(calc(-8 * var(--u)))}86%{transform:translateY(0);opacity:1}96%,100%{opacity:0;transform:scale(1.04)}}
+@keyframes l4s1{0%,56%{opacity:0;transform:translate(calc(-90 * var(--u)),calc(-50 * var(--u))) scale(.2) rotate(-40deg)}68%,100%{opacity:1;transform:none}}
+@keyframes l4s2{0%,60%{opacity:0;transform:translateY(calc(-110 * var(--u))) scale(.2)}72%,100%{opacity:1;transform:none}}
+@keyframes l4s3{0%,64%{opacity:0;transform:translate(calc(90 * var(--u)),calc(-50 * var(--u))) scale(.2) rotate(40deg)}76%,100%{opacity:1;transform:none}}
+@keyframes l4pr{0%,66%{opacity:0;transform:scale(.7)}70%{opacity:.7}100%{opacity:0;transform:scale(1.5)}}
+@keyframes l4nm{0%,50%{opacity:0;transform:translateY(calc(14 * var(--u)))}64%,88%{opacity:1;transform:none}96%,100%{opacity:0}}
+@keyframes l4bn{0%,100%{transform:translateY(0);opacity:.5}50%{transform:translateY(calc(-10 * var(--u)));opacity:1}}
+
+/* Reduced motion: the finished logo, no animation, and no minimum time (see SiteLoader.tsx) */
+@media (prefers-reduced-motion:reduce){
+#gmd-loader,#gmd-loader .l4-in{transition:none}
+#gmd-loader *,#gmd-loader *::before,#gmd-loader *::after{animation:none !important}
+#gmd-loader .l4-sw{-webkit-mask-image:none;mask-image:none}
+#gmd-loader .l4-pr,#gmd-loader .l4-dot{display:none}
+}
