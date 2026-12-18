@@ -39,6 +39,7 @@ use the WebAssembly versions of the same commands: `npm run dev:wasm`, `npm run 
 | `src/lib/pages.ts`, `src/lib/posts.ts` | URLs, title tags, meta descriptions, breadcrumbs and schema types for every page and article. Each article's card text, reading time and "Last updated" date (`updated`) are in `posts.ts`. |
 | `src/lib/seo.tsx` | Metadata helpers and JSON-LD (Organization, ProfessionalService, Service, FAQPage, BreadcrumbList, CollectionPage, Blog, BlogPosting, HowTo, ContactPage, AboutPage). |
 | `src/lib/faq-extract.ts` | Builds FAQPage data from each page's "Quick answers" markup (and HowTo steps from a step-by-step article's numbered lists), so the schema always matches the page. |
+| `src/app/not-found.tsx` | The 404 page for any address the site does not have (markup in `src/content/not-found.tsx`, styles in `src/styles/pages/not-found.css`). Next.js sends it with a 404 status and `noindex`. |
 | `src/app/sitemap.ts`, `src/app/robots.ts`, `src/app/llms.txt/` | `/sitemap.xml`, `/robots.txt` (search and AI crawlers allowed by name) and `/llms.txt`. |
 | `next.config.ts` | `trailingSlash: true` (URLs end in `/`, as in the content plan) and permanent redirects from the first build's addresses. |
 | `src/content/` | Page markup, converted from the design. |
